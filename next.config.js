@@ -65,6 +65,12 @@ const nextConfig = {
           has: [{ type: "host", value: "(?<subdomain>(?!www\\.)[a-z0-9-]+)\\.swibble\\.net" }],
           destination: "/linkhub/:subdomain",
         },
+        // www.swibble.net/promostand: the 3D promo stand configurator. It is its own Vercel
+        // project (repo Swibble-net/swibble-360-booth, static site + /api/buchen) and is only
+        // passed through here. That page loads all its files from /promostand/…, including
+        // three.js and fonts, so the security headers below apply to it unchanged.
+        { source: "/promostand", destination: "https://swibble-360-booth.vercel.app/promostand" },
+        { source: "/promostand/:path*", destination: "https://swibble-360-booth.vercel.app/promostand/:path*" },
       ],
     };
   },
