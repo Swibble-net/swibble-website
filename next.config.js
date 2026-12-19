@@ -71,6 +71,11 @@ const nextConfig = {
         // three.js and fonts, so the security headers below apply to it unchanged.
         { source: "/promostand", destination: "https://swibble-360-booth.vercel.app/promostand" },
         { source: "/promostand/:path*", destination: "https://swibble-360-booth.vercel.app/promostand/:path*" },
+        // www.swibble.net/partner: the sales platform for Swibble's sales partners (same project as
+        // /promostand, folder partner/). Login by partner code; the customer confirms an order at
+        // /partner/bestaetigen. Shared files and API routes are loaded from /promostand/….
+        { source: "/partner", destination: "https://swibble-360-booth.vercel.app/partner" },
+        { source: "/partner/:path*", destination: "https://swibble-360-booth.vercel.app/partner/:path*" },
       ],
     };
   },
