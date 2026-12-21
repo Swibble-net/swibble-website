@@ -1,5 +1,6 @@
 import CtaLink from "@/components/CtaLink";
 import HeroVisual from "@/components/HeroVisual";
+import TvBanner from "@/components/TvBanner";
 import { CTA_LABEL } from "@/lib/cta";
 
 const LandingPart = () => {
@@ -10,6 +11,7 @@ const LandingPart = () => {
         className="bg-[#FDF5FF] bg-cover absolute top-0 bottom-0 right-0 left-0 -z-10 w-screen -mt-20 -mx-4 lg:-mx-20"
       ></div>
       <div className="flex flex-col gap-5">
+        <TvBanner />
         <h1 className="text-[#000D36] font-bold text-3xl leading-tight lg:text-5xl lg:leading-[1.15]">
           Social Media, Live-Events, Design & Software
         </h1>
