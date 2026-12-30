@@ -22,7 +22,7 @@ import {
 } from "@/lib/landing/followers";
 
 // <SEO> appends this to every title that does not start with the brand.
-const TITLE_SUFFIX = " | Swibble UG";
+const TITLE_SUFFIX = " | Swibble GmbH";
 
 describe("landing page definitions", () => {
   it("registers exactly the pages listed in LANDING_LINKS", () => {

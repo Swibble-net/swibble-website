@@ -51,7 +51,7 @@ export interface LandingPageContent {
   /** URL path without the leading slash; must match an entry in lib/landing/links.ts. */
   slug: string;
   seo: {
-    /** Max. ~60 characters including the " | Swibble UG" suffix added by <SEO>. */
+    /** Max. ~60 characters including the " | Swibble GmbH" suffix added by <SEO>. */
     title: string;
     /** ~150 characters. */
     description: string;

@@ -223,7 +223,7 @@ const BewerbenPage: NextPageWithLayout<Props> = ({
                 Datenschutz
               </Link>
             </div>
-            <p>© {new Date().getFullYear()} Swibble UG (haftungsbeschränkt)</p>
+            <p>© {new Date().getFullYear()} Swibble GmbH</p>
           </footer>
         </main>
       </div>

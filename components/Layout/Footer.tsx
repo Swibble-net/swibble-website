@@ -178,7 +178,7 @@ const Footer = () => {
 
       <div className="mx-auto mt-12 flex w-full max-w-7xl flex-col items-start gap-5 border-t border-white/10 pt-6 text-xs font-light lg:flex-row lg:items-center lg:justify-between">
         <p className="text-[#ADADAD]">
-          © {year} Swibble UG (haftungsbeschränkt)
+          © {year} Swibble GmbH
         </p>
         <ul className="flex flex-wrap items-center gap-x-6 gap-y-3">
           <li>

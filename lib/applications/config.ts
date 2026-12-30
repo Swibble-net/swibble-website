@@ -92,7 +92,7 @@ export const PHOTO_MAX_BYTES = 300 * 1024;
  * Wording of the consents, stored verbatim with every application together
  * with the timestamp. Bump the version whenever the text changes.
  */
-export const CONSENT_VERSION = "2026-09-v3";
+export const CONSENT_VERSION = "2026-12-v4";
 
 export const CONTACT_CONSENT_TEXT =
   "Ich bin damit einverstanden, dass Swibble meine Bewerbung in den Swibble-Bewerberpool aufnimmt und dort dauerhaft bis zu meinem Widerruf speichert, um mich auch für spätere Videos und Aktionen anfragen zu können. Swibble darf mich dazu per E-Mail, per Telefon/WhatsApp und über die von mir angegebenen Social-Media-Profile kontaktieren. Diese Einwilligung kann ich jederzeit per E-Mail an info@swibble.net widerrufen; meine Daten werden dann gelöscht.";
@@ -115,7 +115,7 @@ export const MEDIA_CONSENT_TEXT =
  * selected activities. DRAFT — needs legal review.
  */
 export const GUARDIAN_DECLARATION_INTRO =
-  "Ich bin / Wir sind für das oben genannte Kind sorgeberechtigt und damit einverstanden, dass es sich bei der Swibble UG (haftungsbeschränkt), Königstraße 30, 52064 Aachen, bewirbt für: {roles}.";
+  "Ich bin / Wir sind für das oben genannte Kind sorgeberechtigt und damit einverstanden, dass es sich bei der Swibble GmbH, Königstraße 30, 52064 Aachen, bewirbt für: {roles}.";
 
 export const GUARDIAN_DECLARATION_CLAUSES = [
   "Datenverarbeitung: Ich willige / Wir willigen – auch stellvertretend für mein / unser Kind – darin ein, dass Swibble die im Bewerbungsformular angegebenen Daten des Kindes (Name, Geburtsdatum, Wohnort, E-Mail-Adresse, Handynummer, Social-Media-Profilnamen, Freitext, freiwillig hochgeladene Fotos) sowie meine / unsere Kontaktdaten und diese Erklärung verarbeitet, in den Swibble-Bewerberpool aufnimmt und dort bis zum Widerruf speichert, um das Kind auch für spätere Videos und Aktionen anfragen zu können.",
@@ -199,7 +199,7 @@ export const RELEASE_FILE_MAX_BYTES = 800 * 1024;
 
 export const PORTFOLIO_URL_MAX_LENGTH = 300;
 
-export const CREATOR_CONSENT_VERSION = "2026-10-creator-v4";
+export const CREATOR_CONSENT_VERSION = "2026-12-creator-v5";
 
 /**
  * Release the creator signs online. Single source for the signing step, the
@@ -207,7 +207,7 @@ export const CREATOR_CONSENT_VERSION = "2026-10-creator-v4";
  * "{roles}" are filled in. DRAFT — needs legal review.
  */
 export const CREATOR_RELEASE_INTRO =
-  "Ich, {name}, möchte in den Swibble Creator Pool der Swibble UG (haftungsbeschränkt), Königstraße 30, 52064 Aachen, aufgenommen werden – als: {roles}. Dazu erkläre ich:";
+  "Ich, {name}, möchte in den Swibble Creator Pool der Swibble GmbH, Königstraße 30, 52064 Aachen, aufgenommen werden – als: {roles}. Dazu erkläre ich:";
 
 export const CREATOR_RELEASE_CLAUSES = [
   "Vorstellung bei Kunden: Swibble darf mich als „Swibble Creator“ bestehenden und möglichen Kunden vorstellen und mich für Aufträge vorschlagen. Dafür darf Swibble meinen Namen, mein Alter, meinen Wohnort (Stadt), meinen Steckbrief (Geschlecht, Größe, Nationalität, Sprachen), meine Fotos, meine Social-Media-Profile samt Reichweite sowie meine Setcard bzw. mein Portfolio an diese Kunden weitergeben, z. B. in Angeboten, Präsentationen und Creator-Übersichten. Meine Telefonnummer und E-Mail-Adresse gibt Swibble nur nach Rücksprache mit mir weiter.",
@@ -227,7 +227,7 @@ export const CREATOR_RELEASE_ACCEPT_TEXT =
  * step. "{child}" and "{roles}" are filled in. DRAFT — needs legal review.
  */
 export const CREATOR_GUARDIAN_INTRO =
-  "Ich bin / Wir sind für {child} sorgeberechtigt und damit einverstanden, dass sich {child} beim Swibble Creator Pool der Swibble UG (haftungsbeschränkt), Königstraße 30, 52064 Aachen, bewirbt – als: {roles}.";
+  "Ich bin / Wir sind für {child} sorgeberechtigt und damit einverstanden, dass sich {child} beim Swibble Creator Pool der Swibble GmbH, Königstraße 30, 52064 Aachen, bewirbt – als: {roles}.";
 
 export const CREATOR_GUARDIAN_CLAUSES = [
   "Creator-Freigabe: Ich stimme der Erklärung meines / unseres Kindes (Vorstellung bei Kunden, Werbung als Swibble Creator, Rechte an Fotos und Unterlagen, Aufträge, Speicherung und Kontakt, Widerruf) zu und gebe sie auch im eigenen Namen ab.",

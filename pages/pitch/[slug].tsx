@@ -173,7 +173,7 @@ const PitchDeckPageView: NextPageWithLayout<Props> = ({ slug, customer, title, p
               Datenschutz
             </Link>
           </div>
-          <p>© {new Date().getFullYear()} Swibble UG (haftungsbeschränkt)</p>
+          <p>© {new Date().getFullYear()} Swibble GmbH</p>
         </footer>
       </div>
 

@@ -10,7 +10,7 @@
 
 | Field | Value |
 |-------|-------|
-| Legal name | Swibble UG (haftungsbeschränkt) |
+| Legal name | Swibble GmbH |
 | Brand | Swibble |
 | Type | Digital agency (social media, live events, design, software development) |
 | Founded | 2022 |

@@ -5,7 +5,7 @@ const Impressum = () => {
     <>
       <SEO
         title="Impressum – Swibble"
-        description="Impressum der Swibble UG (haftungsbeschränkt), Königstraße 30, 52064 Aachen. Kontakt: info@swibble.net"
+        description="Impressum der Swibble GmbH, Königstraße 30, 52064 Aachen. Kontakt: info@swibble.net"
         canonical="/impressum"
         noIndex={true}
       />
@@ -18,7 +18,7 @@ const Impressum = () => {
           Postanschrift
         </h4>
         <p>
-          Swibble UG (haftungsbeschränkt)
+          Swibble GmbH
           <br /> Königstraße 30
           <br /> 52064 Aachen
           <br /> Germany
@@ -46,7 +46,7 @@ const Impressum = () => {
           Verantwortlich für den Inhalt nach § 55 Abs. 2 RStV
         </h4>
         <p>
-          Swibble UG (haftungsbeschränkt)
+          Swibble GmbH
           <br />
           Königstraße 30
           <br />
@@ -132,7 +132,7 @@ const Impressum = () => {
         </h4>
         <p>
           Bitte beachten Sie, dass die über Swibble abrufbaren Inhalte in der
-          Regel nicht von der Swibble UG, sondern allein von den jeweiligen
+          Regel nicht von der Swibble GmbH, sondern allein von den jeweiligen
           Nutzern zur Verfügung gestellt werden. Nehmen sie mit angegebenen Mail
           Adressen kontakt auf um unerwünschte Inhalte entfernen zu lassen.
         </p>

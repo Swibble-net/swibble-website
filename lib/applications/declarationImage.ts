@@ -229,7 +229,7 @@ export async function renderSignedDocument(
     y += 16;
     ctx.fillStyle = "#8a7791";
     paragraph(
-      "Swibble UG (haftungsbeschränkt) · Königstraße 30 · 52064 Aachen · info@swibble.net · www.swibble.net",
+      "Swibble GmbH · Königstraße 30 · 52064 Aachen · info@swibble.net · www.swibble.net",
       font(16),
       24,
       0,
