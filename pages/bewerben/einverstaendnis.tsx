@@ -64,8 +64,8 @@ const EinverstaendnisPage: NextPageWithLayout = () => (
           Einverständniserklärung der Erziehungsberechtigten
         </h1>
         <p className="mt-1 text-[#556987]">
-          zur Bewerbung eines minderjährigen Kindes bei der Swibble UG
-          (haftungsbeschränkt), Königstraße 30, 52064 Aachen
+          zur Bewerbung eines minderjährigen Kindes bei der Swibble GmbH,
+          Königstraße 30, 52064 Aachen
         </p>
 
         <h2 className="mt-7 text-sm font-bold uppercase tracking-wide text-[#B718EC]">
@@ -120,7 +120,7 @@ const EinverstaendnisPage: NextPageWithLayout = () => (
         </div>
 
         <p className="mt-10 border-t border-[#F0E4F5] pt-3 text-center text-[11px] text-[#8a7791]">
-          Swibble UG (haftungsbeschränkt) · Königstraße 30 · 52064 Aachen ·
+          Swibble GmbH · Königstraße 30 · 52064 Aachen ·
           info@swibble.net · www.swibble.net
         </p>
       </article>

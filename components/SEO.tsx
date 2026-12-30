@@ -1,7 +1,7 @@
 import Head from "next/head";
 
 const SITE_URL = "https://www.swibble.net";
-const COMPANY_NAME = "Swibble UG";
+const COMPANY_NAME = "Swibble GmbH";
 const TWITTER_HANDLE = "@swibble_net";
 
 interface SEOProps {

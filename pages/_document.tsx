@@ -6,9 +6,9 @@ export default function Document() {
       <Head>
         <meta charSet="utf-8" />
         <meta name="theme-color" content="#B718EC" />
-        <meta name="author" content="Swibble UG (haftungsbeschränkt)" />
-        <meta name="publisher" content="Swibble UG" />
-        <meta name="copyright" content="Swibble UG (haftungsbeschränkt)" />
+        <meta name="author" content="Swibble GmbH" />
+        <meta name="publisher" content="Swibble GmbH" />
+        <meta name="copyright" content="Swibble GmbH" />
         <meta name="category" content="Digitalagentur, Social Media, Live-Events, Design, Software-Entwicklung" />
         <meta name="application-name" content="Swibble" />
         <meta name="apple-mobile-web-app-title" content="Swibble" />

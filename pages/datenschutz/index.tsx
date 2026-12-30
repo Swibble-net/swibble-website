@@ -7,7 +7,7 @@ const Datenschutz = () => {
     <>
       <SEO
         title="Datenschutzerklärung – Swibble"
-        description="Datenschutzerklärung der Swibble UG (haftungsbeschränkt): Informationen zur Verarbeitung personenbezogener Daten gemäß DSGVO."
+        description="Datenschutzerklärung der Swibble GmbH: Informationen zur Verarbeitung personenbezogener Daten gemäß DSGVO."
         canonical="/datenschutz"
         noIndex={true}
       />
@@ -27,7 +27,7 @@ const Datenschutz = () => {
           </p>
           <br />
           <p>
-            Swibble UG (haftungsbeschränkt)
+            Swibble GmbH
             <br /> Königstraße 30
             <br /> 52064 Aachen
             <br /> Germany

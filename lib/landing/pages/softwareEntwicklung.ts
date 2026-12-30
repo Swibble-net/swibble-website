@@ -3,7 +3,7 @@ import type { LandingPageContent } from "@/lib/landing/types";
 export const softwareEntwicklung: LandingPageContent = {
   slug: "software-entwicklung",
   seo: {
-    title: "Software-Entwicklung: Websites, Web-Apps & Apps",
+    title: "Softwareentwicklung: Websites, Web-Apps, Apps",
     description:
       "Individuelle Software-Entwicklung aus Aachen: Swibble baut Websites, Web-Apps und mobile Apps inklusive Design und Qualitätssicherung. Kostenloses Erstgespräch.",
   },

@@ -167,7 +167,7 @@ const LinkHubPage: NextPageWithLayout<Props> = ({ profile, links }) => (
             </Link>
           </div>
           <p className="text-center text-xs text-[#a99fb0]">
-            © {new Date().getFullYear()} Swibble UG (haftungsbeschränkt)
+            © {new Date().getFullYear()} Swibble GmbH
           </p>
         </div>
       </div>
